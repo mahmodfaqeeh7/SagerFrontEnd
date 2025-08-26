@@ -1,0 +1,10 @@
+.drone-arrow {
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 18px solid #3b82f6; /* blue arrow */
+    transition: transform 0.2s ease;
+    cursor: pointer;
+  }
+  

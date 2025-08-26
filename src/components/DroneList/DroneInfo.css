@@ -1,0 +1,30 @@
+.drone-info {
+  padding: 0.8rem;
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+.drone-info .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.drone-info .drone-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.drone-info .status-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #ececec;
+}
+
+.drone-info p {
+  margin: 2px 0;
+  font-size: 13px;
+  color: #d2d2d2;
+}

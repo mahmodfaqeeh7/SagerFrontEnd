@@ -1,0 +1,45 @@
+/* App.css */
+
+body{
+  margin: 0;
+}
+.app {
+    display: flex;
+    min-height: 100vh;
+    background: #121212;
+    color: #fff;
+  }
+  
+  .sidebar {
+    width: 25%;
+    background: #1e1e1e;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+  }
+  
+  .sidebar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .sidebar nav button {
+    display: block;
+    width: 100%;
+    background: transparent;
+    border: none;
+    padding: 10px;
+    text-align: left;
+    color: #aaa;
+    cursor: pointer;
+  }
+  .sidebar nav button.active {
+    background: #333;
+    color: #fff;
+  }
+  
+  .map-area {
+    flex: 1;
+    position: relative;
+  }

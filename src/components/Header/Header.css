@@ -1,0 +1,24 @@
+.header-container {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 999;
+    padding: 5px 20px;
+    box-sizing: border-box;
+    background-color: #0c0c0c; /* Light gray background */
+    font-family: Arial, sans-serif;
+  }
+  
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo img {
+    height: 25; /* Adjust logo size */
+  }
+  
+  
+  
+  

@@ -1,0 +1,26 @@
+/* Counter */
+.map-area .counter {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: rgb(235, 235, 235);
+    color: rgb(1, 1, 1);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+  }
+
+ .circle {
+    background-color: #111;
+    color: white;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}

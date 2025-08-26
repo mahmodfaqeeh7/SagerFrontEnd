@@ -1,0 +1,154 @@
+/* Sidebar container */
+
+
+/* Entire drone list container */
+.drone-list {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Header row */
+.drone-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+/* Close button */
+.close-btn {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.close-btn:hover {
+  color: #fff;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  margin-bottom: 10px;
+}
+.tabs button {
+  flex: 1;
+  padding: 6px;
+  background: #222;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+}
+.tabs button.active {
+  background: #333;
+  color: #fff;
+}
+
+/* Scrollable list area */
+.drone-list-items {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+/* UL reset */
+.drone-list-items ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Drone card styles (same as before) */
+.drone-item {
+  background: #111;
+  border: 1px solid #2e2e3e;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #eaeaea;
+  font-family: 'Segoe UI', sans-serif;
+}
+.drone-item:hover {
+  background: #2a2a3f;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px);
+}
+.drone-item.active {
+  border: 1px solid #3b82f6;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.6);
+}
+.drone-item .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+.drone-item .header span:first-child {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+}
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.drone-item p {
+  margin: 3px 0;
+  font-size: 0.85rem;
+  color: #b5b5c5;
+}
+/* Tab buttons */
+.drone-list .tabs button {
+  flex: 1;
+  padding: 8px 0;
+  background: transparent;
+  border: none;
+  color: #ccc;
+  font-size: 14px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+/* Active tab */
+.drone-list .tabs button.active {
+  font-weight: bold;
+  color: #fff;
+}
+/* Red rectangle underline */
+.drone-list .tabs button.active::after {
+  content: "";
+  position: absolute;
+  bottom: -2px; /* just below the text */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 3px;
+  background: red;
+  border-radius: 2px;
+}
+
+/* Info grid */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 equal columns */
+  gap: 10px 15px; /* row gap / column gap */
+  margin-top: 8px;
+}
+
+.info-grid p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #b5b5c5;
+}
+
+.info-grid strong {
+  color: #fff;
+  font-weight: 600;
+}
