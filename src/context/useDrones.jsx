@@ -10,7 +10,7 @@ export const DroneProvider = ({ children }) => {
   const [drones, setDrones] = useState({}); // {registration: {properties, path: []}}
 
   useEffect(() => {
-    const socket = io("http://localhost:9013");
+    const socket = io("https://sagerbackend.onrender.com");
 
     socket.on("message", (data) => {
       if (!data.features) return;
@@ -39,3 +39,4 @@ export const DroneProvider = ({ children }) => {
     </DroneContext.Provider>
   );
 };
+
